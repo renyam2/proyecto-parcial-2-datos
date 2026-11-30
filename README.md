@@ -1,5 +1,7 @@
 # Proyecto Parcial 2 — Generación de datos
 
+**Repositorio:** [https://github.com/renyam2/proyecto-parcial-2-datos](https://github.com/renyam2/proyecto-parcial-2-datos)
+
 **Curso:** EXTRACCIÓN DE CONOCIMIENTO EN BASES DE DATOS
 **Docente:** M.C.C. Emmanuel Martínez Hernández
 **Alumno:** Ramírez Ramírez Elian Eduardo — No. de matrícula: 2023371006
