@@ -1,0 +1,116 @@
+{
+  "B1_auc_clase1_vs_clase2": 0.8089,
+  "B1_coefs": {
+    "tasa_rebote": 0.5372,
+    "duracion_promedio_sesion": -0.7482,
+    "dias_envio": 0.886,
+    "tasa_devoluciones": 0.1822
+  },
+  "B1_intercept": -0.7338,
+  "B1_n_clase1": 264869,
+  "B1_n_clase2": 151632,
+  "B2_varianza_5comp": 0.7251,
+  "B2_varianza_por_comp": [
+    0.2269,
+    0.1748,
+    0.1119,
+    0.1104,
+    0.1011
+  ],
+  "B2_f1_reglog_full": 0.7483,
+  "B2_f1_xgb_full": 0.8522,
+  "B2_f1_reglog_pca5": 0.7368,
+  "B2_f1_xgb_pca5": 0.7723,
+  "B2_degradation_reglog": 0.0115,
+  "B2_degradation_xgb": 0.0799,
+  "B2_loadings_pca": {
+    "PC1": {
+      "n_sesiones": -0.001,
+      "tasa_rebote": -0.385,
+      "duracion_promedio_sesion": 0.3832,
+      "paginas_promedio_sesion": -0.0038,
+      "n_ordenes": 0.0606,
+      "total_pagado": 0.2074,
+      "dias_envio": -0.5278,
+      "tasa_devoluciones": -0.2915,
+      "calificacion_promedio": 0.5429
+    },
+    "PC2": {
+      "n_sesiones": -0.0005,
+      "tasa_rebote": 0.0518,
+      "duracion_promedio_sesion": -0.0528,
+      "paginas_promedio_sesion": 0.0008,
+      "n_ordenes": 0.712,
+      "total_pagado": 0.6647,
+      "dias_envio": 0.1174,
+      "tasa_devoluciones": 0.1706,
+      "calificacion_promedio": -0.0536
+    },
+    "PC3": {
+      "n_sesiones": 0.7172,
+      "tasa_rebote": 0.0385,
+      "duracion_promedio_sesion": 0.0312,
+      "paginas_promedio_sesion": 0.695,
+      "n_ordenes": -0.0011,
+      "total_pagado": 0.0009,
+      "dias_envio": -0.0086,
+      "tasa_devoluciones": 0.0056,
+      "calificacion_promedio": 0.006
+    },
+    "PC4": {
+      "n_sesiones": -0.6949,
+      "tasa_rebote": -0.0126,
+      "duracion_promedio_sesion": -0.0197,
+      "paginas_promedio_sesion": 0.7187,
+      "n_ordenes": 0.0003,
+      "total_pagado": 0.0003,
+      "dias_envio": -0.0002,
+      "tasa_devoluciones": -0.0088,
+      "calificacion_promedio": 0.0037
+    },
+    "PC5": {
+      "n_sesiones": -0.0089,
+      "tasa_rebote": -0.3381,
+      "duracion_promedio_sesion": 0.3453,
+      "paginas_promedio_sesion": 0.0053,
+      "n_ordenes": -0.0161,
+      "total_pagado": -0.1469,
+      "dias_envio": -0.0043,
+      "tasa_devoluciones": 0.8622,
+      "calificacion_promedio": 0.0332
+    }
+  },
+  "B3_fn_por_canal": {
+    "NA": {
+      "FN": 1103,
+      "clase2_total": 12126,
+      "tasa_FN": 0.091
+    },
+    "email": {
+      "FN": 2943,
+      "clase2_total": 38055,
+      "tasa_FN": 0.0773
+    },
+    "organico": {
+      "FN": 2933,
+      "clase2_total": 37932,
+      "tasa_FN": 0.0773
+    },
+    "paid_search": {
+      "FN": 2788,
+      "clase2_total": 37600,
+      "tasa_FN": 0.0741
+    },
+    "referido": {
+      "FN": 2837,
+      "clase2_total": 37677,
+      "tasa_FN": 0.0753
+    },
+    "social_ads": {
+      "FN": 5042,
+      "clase2_total": 37610,
+      "tasa_FN": 0.1341
+    }
+  },
+  "B3_canal_mas_FN": "social_ads"
+}

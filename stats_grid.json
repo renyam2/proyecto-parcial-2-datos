@@ -1,0 +1,63 @@
+{
+  "n_filas": 4590000,
+  "clases": {
+    "0": 2294992,
+    "1": 1836002,
+    "2": 459006
+  },
+  "C1_subconjunto_industrial_temp30": {
+    "n_filas": 134044,
+    "clases": {
+      "0": 24967,
+      "1": 68048,
+      "2": 41029
+    },
+    "tasa_critica": 0.3061
+  },
+  "C1_total_industrial": 942877,
+  "C1_total_temp_gt_30": 649840,
+  "C2_varianza_por_componente": [
+    0.2503,
+    0.2501,
+    0.2499
+  ],
+  "C2_loadings": {
+    "PC1": {
+      "voltaje_v": 0.5094,
+      "corriente_a": 0.1568,
+      "factor_potencia": 0.6295,
+      "temperatura_c": 0.5654
+    },
+    "PC2": {
+      "voltaje_v": 0.3699,
+      "corriente_a": 0.8058,
+      "factor_potencia": -0.0933,
+      "temperatura_c": -0.4529
+    },
+    "PC3": {
+      "voltaje_v": 0.7645,
+      "corriente_a": -0.4251,
+      "factor_potencia": -0.4835,
+      "temperatura_c": -0.0325
+    }
+  },
+  "C2_PC1_promedio_por_clase": {
+    "0": -0.2049,
+    "1": 0.1266,
+    "2": 0.5174
+  },
+  "C3_por_generacion": {
+    "0": {
+      "n": 3188167,
+      "criticas": 322923,
+      "tasa_critica": 0.1013
+    },
+    "1": {
+      "n": 1401833,
+      "criticas": 136083,
+      "tasa_critica": 0.0971
+    }
+  },
+  "C3_n_sub_pre_2005": 1401833,
+  "C3_n_sub_modernas": 3188167
+}

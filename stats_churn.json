@@ -1,0 +1,81 @@
+{
+  "n_usuarios": 804000,
+  "clases": {
+    "0": 387499,
+    "1": 264869,
+    "2": 151632
+  },
+  "B1_resumen_por_clase": {
+    "0": {
+      "tasa_rebote": 0.1799,
+      "duracion_promedio_sesion": 284.2211,
+      "dias_envio": 2.312,
+      "tasa_devoluciones": 0.0397
+    },
+    "1": {
+      "tasa_rebote": 0.3403,
+      "duracion_promedio_sesion": 227.3575,
+      "dias_envio": 4.0185,
+      "tasa_devoluciones": 0.1302
+    },
+    "2": {
+      "tasa_rebote": 0.5015,
+      "duracion_promedio_sesion": 170.7655,
+      "dias_envio": 5.797,
+      "tasa_devoluciones": 0.2197
+    }
+  },
+  "B1_auc_individual": {
+    "tasa_rebote": 0.657,
+    "duracion_promedio_sesion": 0.3026,
+    "dias_envio": 0.7769,
+    "tasa_devoluciones": 0.5755
+  },
+  "B1_auc_combinada_4vars": 0.8416,
+  "B2_varianza_cumulativa_5comp": 0.7369,
+  "B2_varianza_por_componente": [
+    0.2371,
+    0.1772,
+    0.1112,
+    0.1111,
+    0.1004,
+    0.0911,
+    0.0792,
+    0.0539,
+    0.0388
+  ],
+  "B3_clases_por_canal": {
+    "email": {
+      "0": 78216,
+      "1": 48832,
+      "2": 24931
+    },
+    "organico": {
+      "0": 77685,
+      "1": 48815,
+      "2": 24687
+    },
+    "paid_search": {
+      "0": 77456,
+      "1": 48900,
+      "2": 24603
+    },
+    "referido": {
+      "0": 77525,
+      "1": 48827,
+      "2": 24652
+    },
+    "social_ads": {
+      "0": 53219,
+      "1": 53634,
+      "2": 43667
+    }
+  },
+  "B3_tasa_clase2_por_canal": {
+    "email": 0.164,
+    "organico": 0.1633,
+    "paid_search": 0.163,
+    "referido": 0.1633,
+    "social_ads": 0.2901
+  }
+}

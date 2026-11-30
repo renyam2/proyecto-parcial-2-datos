@@ -1,0 +1,20 @@
+# Sistema y entornos
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Bases de datos fuente (>100 MB c/u → no se pueden versionar en GitHub)
+*.db
+
+# Datos generados (≈1 GB de CSVs — se regeneran con generate_data.py)
+data/
+
+# Documentos finales (enunciado y reporte PDF) — no son datos
+*.pdf
+
+# Logo de la portada (solo para el reporte)
+uteq-logo-*.webp
+
+# Generador del reporte (documento final, no es dato)
+src/build_report.py
